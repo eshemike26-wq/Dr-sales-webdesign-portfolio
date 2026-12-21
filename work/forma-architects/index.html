@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FORMA — Architecture studio</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:'Instrument Sans',sans-serif;background:#fff;color:#0c0c0c}
+a{color:inherit;text-decoration:none}
+nav{display:flex;justify-content:space-between;padding:22px 3vw;font-size:14px}
+.logo{font-weight:700;letter-spacing:.4em}
+nav ul{display:flex;gap:28px;list-style:none}
+.hero{position:relative;display:grid;grid-template-columns:repeat(6,1fr);min-height:82vh;border-top:1px solid #0c0c0c}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0c0c0c14 1px,transparent 1px) 0 0/calc(100%/6) 100%;pointer-events:none}
+.title{grid-column:1/4;padding:5vh 3vw;display:flex;flex-direction:column;justify-content:space-between}
+.idx{font-size:13px;color:#777}
+h1{font-size:clamp(44px,6vw,100px);line-height:.95;letter-spacing:-.05em;font-weight:500}
+.title p{max-width:24em;line-height:1.6;color:#444;margin-top:18px}
+.title a{display:inline-block;margin-top:20px;border-bottom:1px solid #0c0c0c;padding-bottom:4px;font-weight:500}
+.build{grid-column:4/7;position:relative;background:#e9e7e2;overflow:hidden}
+.build svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{position:absolute;left:24px;bottom:22px;font-size:13px;background:#fff;padding:10px 14px}
+.proj{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid #0c0c0c;font-size:14px}.proj div{padding:16px 3vw 24px 1vw;border-right:1px solid #0c0c0c14}.proj div:first-child{padding-left:3vw}.proj b{display:block;font-size:18px;font-weight:500;margin-top:4px}
+footer{padding:16px 3vw;font-size:12px;color:#777;border-top:1px solid #0c0c0c}
+@media(max-width:800px){.title,.build{grid-column:1/-1}.build{min-height:50vh}.proj{grid-template-columns:1fr 1fr}nav ul{display:none}}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="#">FORMA</a><ul><li>Projects</li><li>Studio</li><li>Journal</li><li>Contact</li></ul><span>Lisbon — London</span></nav>
+<section class="hero">
+  <div class="title">
+    <span class="idx">(01) Selected project — Casa Serra, 2026</span>
+    <div>
+      <h1>Buildings that hold the light.</h1>
+      <p>An architecture studio of eleven, designing homes, galleries and quiet public spaces in concrete, timber and stone.</p>
+      <a href="#">View all projects ↗</a>
+    </div>
+  </div>
+  <div class="build" aria-hidden="true">
+    <svg viewBox="0 0 600 700" preserveAspectRatio="xMidYMid slice">
+      <rect width="600" height="700" fill="#e9e7e2"/>
+      <path d="M0 520 H600 V700 H0Z" fill="#cfccc4"/>
+      <path d="M80 520 V260 H420 V520Z" fill="#f6f5f1"/>
+      <path d="M260 260 V140 H560 V420 H420 V260Z" fill="#dcd9d1"/>
+      <path d="M420 420 H560 V520 H420Z" fill="#bdb9af"/>
+      <path d="M120 330 H380 V470 H120Z" fill="#2b2b2b"/>
+      <path d="M120 330 L380 470" stroke="#ffffff22" stroke-width="2"/>
+      <path d="M300 180 H520 V240 H300Z" fill="#2b2b2b" opacity=".85"/>
+      <path d="M0 520 L120 470 V520Z" fill="#a9a59b" opacity=".6"/>
+      <path d="M380 470 L600 600 V700 L380 520Z" fill="#00000012"/>
+    </svg>
+    <span class="cap">Casa Serra · Sintra, Portugal</span>
+  </div>
+</section>
+<section class="proj"><div>Residential<b>Casa Serra</b></div><div>Cultural<b>Tide Gallery</b></div><div>Hospitality<b>Hotel Alva</b></div><div>Public<b>River Steps</b></div><div>Residential<b>Pine House</b></div><div>Workplace<b>Studio 9</b></div></section>
+<footer>Concept design by Dr Sales · FORMA is a fictional studio.</footer>
+</body></html>

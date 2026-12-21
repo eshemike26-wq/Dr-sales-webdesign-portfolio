@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solace — Day spa &amp; wellness</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Nunito+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:'Nunito Sans',sans-serif;background:#f3eee9;color:#4a4039;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+nav{display:flex;justify-content:space-between;align-items:center;padding:28px 6vw;position:relative;z-index:2}
+.logo{font-family:Italiana,serif;font-size:34px;letter-spacing:.18em}
+nav ul{display:flex;gap:40px;list-style:none;font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:300}
+nav .cta{background:#8c9a85;color:#fff;padding:13px 26px;border-radius:99px;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.hero{position:relative;min-height:80vh;display:grid;place-items:center;text-align:center;padding:4vh 6vw 10vh}
+.blob{position:absolute;border-radius:50%;filter:blur(2px)}
+.b1{width:46vw;height:46vw;left:-10vw;top:-8vw;background:radial-gradient(circle at 40% 40%,#e9cfc2,#e9cfc200 70%)}
+.b2{width:40vw;height:40vw;right:-8vw;bottom:-14vw;background:radial-gradient(circle at 50% 50%,#c9d3c1,#c9d3c100 70%)}
+.arch{position:absolute;left:50%;top:50%;width:min(34vw,440px);aspect-ratio:3/4;transform:translate(-50%,-48%);border-radius:999px 999px 24px 24px;background:linear-gradient(180deg,#e7ddd2,#d8c8b8);box-shadow:inset 0 0 0 10px #f3eee9,inset 0 0 0 11px #c7b7a6}
+.arch::after{content:"";position:absolute;left:50%;bottom:18%;width:44%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,#f6efe7 0 30%,#e8d9c9 31% 60%,transparent 61%)}
+.copy{position:relative;z-index:1}
+.kicker{letter-spacing:.4em;text-transform:uppercase;font-size:12px;color:#8c9a85;font-weight:700}
+h1{font-family:Italiana,serif;font-size:clamp(56px,9vw,150px);line-height:.95;font-weight:400;margin:16px 0;color:#3b322c;mix-blend-mode:multiply}
+.copy p{max-width:30em;margin:0 auto;font-size:18px;line-height:1.7;font-weight:300}
+.btn{display:inline-block;margin-top:30px;background:#3b322c;color:#f3eee9;padding:16px 34px;border-radius:99px;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+.menu{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#d9cfc5;border-top:1px solid #d9cfc5}.menu div{background:#f3eee9;padding:40px 6vw;text-align:center}.menu h3{font-family:Italiana,serif;font-size:30px;font-weight:400}.menu p{font-weight:300;margin-top:6px}.menu b{display:block;margin-top:12px;color:#8c9a85;letter-spacing:.1em}
+footer{padding:24px 6vw;font-size:13px;color:#8a7f76;text-align:center}
+@media(max-width:800px){.menu{grid-template-columns:1fr}nav ul{display:none}.arch{width:70vw}}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="#">SOLACE</a><ul><li>Treatments</li><li>Packages</li><li>Gift cards</li></ul><a class="cta" href="#">Book a ritual</a></nav>
+<section class="hero">
+  <span class="blob b1"></span><span class="blob b2"></span><span class="arch" aria-hidden="true"></span>
+  <div class="copy">
+    <p class="kicker">Day spa · Est. 2014</p>
+    <h1>Breathe out.<br>Begin again.</h1>
+    <p>Massage, facials and quiet rituals in a space designed for doing nothing at all.</p>
+    <a class="btn" href="#">Reserve your time</a>
+  </div>
+</section>
+<section class="menu"><div><h3>Hot stone massage</h3><p>90 minutes of deep calm</p><b>$140</b></div><div><h3>Glow facial</h3><p>Cleanse, peel and hydrate</p><b>$110</b></div><div><h3>Couples ritual</h3><p>Side by side, with tea</p><b>$260</b></div></section>
+<footer>Concept design by Dr Sales · Solace is a fictional spa.</footer>
+</body></html>

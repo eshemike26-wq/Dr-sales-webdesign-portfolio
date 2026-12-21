@@ -1,0 +1,35 @@
+// Portfolio projects shown in the 3D showcase.
+// type: 'client' = a real site built for a client or for Dr Sales; 'concept' = a design made to show a style.
+// To add a project: put a 1200x750 WebP screenshot in assets/img/work/ and add a line below.
+window.PROJECTS = [
+  { slug: 'cady-landing',        name: 'Cady Real Estate',     kind: 'Lead-generation landing page', industry: 'Real estate',       style: 'Cinematic scroll video', type: 'client',  url: 'https://cady-landing-page.pages.dev/' },
+  { slug: 'nimbus-analytics',    name: 'Nimbus',               kind: 'SaaS product site',            industry: 'Tech & SaaS',       style: 'Dark glass + gradients', type: 'concept', url: 'work/nimbus-analytics/' },
+  { slug: 'kati-lawrence',       name: 'Kati Lawrence',        kind: 'Realtor website',              industry: 'Real estate',       style: 'Warm editorial',         type: 'client',  url: 'https://kati-lawrence-website.pages.dev/' },
+  { slug: 'ironclad-fitness',    name: 'Ironclad',             kind: 'Gym website',                  industry: 'Health & fitness',  style: 'Neo-brutalist',          type: 'concept', url: 'work/ironclad-fitness/' },
+  { slug: 'copper-kettle',       name: 'Copper Kettle',        kind: 'Coffee subscription store',    industry: 'Food & drink',      style: 'Classic serif',          type: 'concept', url: 'work/copper-kettle/' },
+  { slug: 'cady-website',        name: 'Cady Homes',           kind: 'Six-page realtor website',     industry: 'Real estate',       style: 'Luxury minimal',         type: 'client',  url: 'https://cady-real-estate-website.pages.dev/' },
+  { slug: 'pixel-forge',         name: 'Pixel Forge',          kind: 'Game launch page',             industry: 'Gaming',            style: 'Retro synthwave',        type: 'concept', url: 'work/pixel-forge/' },
+  { slug: 'lumiere-dental',      name: 'Lumière Dental',       kind: 'Dental clinic website',        industry: 'Healthcare',        style: 'Clean medical',          type: 'concept', url: 'work/lumiere-dental/' },
+  { slug: 'remote-assistco',     name: 'Remote AssistCo',      kind: 'Virtual assistant portfolio',  industry: 'Professional services', style: 'Friendly corporate',  type: 'client',  url: 'https://remote-assistco-portfolio.pages.dev/' },
+  { slug: 'harbor-pine-law',     name: 'Harbor & Pine',        kind: 'Law firm website',             industry: 'Professional services', style: 'Navy and gold classic', type: 'concept', url: 'work/harbor-pine-law/' },
+  { slug: 'glow-naturals',       name: 'Glow Naturals',        kind: 'Beauty online store',          industry: 'E-commerce',        style: 'Soft organic',           type: 'concept', url: 'work/glow-naturals/' },
+  { slug: 'velocity-motors',     name: 'Velocity Motors',      kind: 'Car dealership website',       industry: 'Automotive',        style: 'Dark motorsport',        type: 'concept', url: 'work/velocity-motors/' },
+  { slug: 'solace-spa',          name: 'Solace',               kind: 'Day spa website',              industry: 'Health & fitness',  style: 'Calm pastel',            type: 'concept', url: 'work/solace-spa/' },
+  { slug: 'keystone-homes',      name: 'Keystone Homes',       kind: 'Property listings website',    industry: 'Real estate',       style: 'Photo-led modern',       type: 'concept', url: 'work/keystone-homes/' },
+  { slug: 'atlas-freight',       name: 'Atlas Freight',        kind: 'Logistics company website',    industry: 'Logistics',         style: 'Swiss grid',             type: 'concept', url: 'work/atlas-freight/' },
+  { slug: 'bloom-bough',         name: 'Bloom & Bough',        kind: 'Florist online shop',          industry: 'E-commerce',        style: 'Illustrated pastel',     type: 'concept', url: 'work/bloom-bough/' },
+  { slug: 'drsales-growth',      name: 'Dr Sales Growth',      kind: 'Marketing strategist portfolio', industry: 'Marketing',       style: 'Sage editorial',         type: 'client',  url: 'https://drsalesrealtor.com/' },
+  { slug: 'wanderly-travel',     name: 'Wanderly',             kind: 'Travel booking site',          industry: 'Travel',            style: 'Sunset gradients',       type: 'concept', url: 'work/wanderly-travel/' },
+  { slug: 'kora-skincare',       name: 'KORA',                 kind: 'Skincare product page',        industry: 'E-commerce',        style: 'Luxury beige',           type: 'concept', url: 'work/kora-skincare/' },
+  { slug: 'summit-roofing',      name: 'Summit Roofing',       kind: 'Lead-gen site for roofers',    industry: 'Home services',     style: 'High-trust conversion',  type: 'concept', url: 'work/summit-roofing/' },
+  { slug: 'bright-path-academy', name: 'Bright Path Academy',  kind: 'Course landing page',          industry: 'Education',         style: 'Bold purple',            type: 'concept', url: 'work/bright-path-academy/' },
+  { slug: 'low-tide-studio',     name: 'Low Tide',             kind: 'Recording studio website',     industry: 'Music & media',     style: 'Brutalist mono',         type: 'concept', url: 'work/low-tide-studio/' },
+  { slug: 'verde-kitchen',       name: 'Verde',                kind: 'Restaurant website',           industry: 'Food & drink',      style: 'Mediterranean bold',     type: 'concept', url: 'work/verde-kitchen/' },
+  { slug: 'northbridge-capital', name: 'Northbridge Capital',  kind: 'Wealth management website',    industry: 'Finance',           style: 'Minimal monochrome',     type: 'concept', url: 'work/northbridge-capital/' },
+  { slug: 'hudson-threads',      name: 'Hudson Threads',       kind: 'Fashion store redesign',       industry: 'E-commerce',        style: 'Fashion editorial',      type: 'concept', url: 'work/hudson-threads/' },
+  { slug: 'little-acorns',       name: 'Little Acorns',        kind: 'Nursery website',              industry: 'Education',         style: 'Playful colour',         type: 'concept', url: 'work/little-acorns/' },
+  { slug: 'greenfield-solar',    name: 'Greenfield Solar',     kind: 'Solar quote funnel',           industry: 'Home services',     style: 'Fresh eco',              type: 'concept', url: 'work/greenfield-solar/' },
+  { slug: 'paws-and-co',         name: 'Paws & Co',            kind: 'Vet clinic website',           industry: 'Healthcare',        style: 'Friendly rounded',       type: 'concept', url: 'work/paws-and-co/' },
+  { slug: 'crumb-bakery',        name: 'Crumb',                kind: 'Bakery website',               industry: 'Food & drink',      style: 'Retro 70s',              type: 'concept', url: 'work/crumb-bakery/' },
+  { slug: 'forma-architects',    name: 'FORMA',                kind: 'Architecture studio site',     industry: 'Architecture',      style: 'Swiss minimal',          type: 'concept', url: 'work/forma-architects/' }
+];

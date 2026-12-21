@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greenfield Solar — Home solar &amp; batteries</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:Manrope,sans-serif;background:#f2f7ef;color:#123524}
+a{color:inherit;text-decoration:none}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 5vw}
+.logo{font-weight:800;font-size:22px;display:flex;gap:10px;align-items:center}.logo i{width:28px;height:28px;border-radius:50%;background:#f5c518;box-shadow:0 0 0 5px #f5c51844}
+nav ul{display:flex;gap:30px;list-style:none;font-weight:600;color:#3d5a4a}
+nav .cta{background:#123524;color:#fff;padding:12px 22px;border-radius:12px;font-weight:600}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center;padding:4vh 5vw 6vh;min-height:74vh}
+.k{display:inline-flex;gap:8px;align-items:center;background:#dcefd3;color:#1e6b3f;font-weight:600;padding:8px 14px;border-radius:99px;font-size:14px}
+h1{font-size:clamp(44px,5.6vw,88px);line-height:1.02;letter-spacing:-.035em;font-weight:800;margin:20px 0}h1 span{color:#1e9e55}
+.hero p{font-size:19px;line-height:1.6;color:#3d5a4a;max-width:30em}
+.calc{margin-top:28px;background:#fff;border-radius:18px;padding:20px;box-shadow:0 20px 40px #12352414;max-width:520px}
+.calc label{font-weight:600;font-size:14px;color:#3d5a4a}.range{height:8px;border-radius:9px;background:linear-gradient(90deg,#1e9e55 62%,#dcefd3 62%);margin:14px 0;position:relative}.range::after{content:"";position:absolute;left:62%;top:50%;width:22px;height:22px;border-radius:50%;background:#fff;border:4px solid #1e9e55;transform:translate(-50%,-50%)}
+.out{display:flex;justify-content:space-between;align-items:center}.out b{font-size:32px;color:#1e9e55}.out a{background:#f5c518;padding:13px 20px;border-radius:12px;font-weight:800}
+.house{position:relative;aspect-ratio:1.1}
+.house svg{width:100%;height:100%}
+.chip{position:absolute;background:#fff;border-radius:14px;padding:12px 16px;box-shadow:0 16px 30px #12352422;font-size:14px;font-weight:600}.chip b{display:block;font-size:22px;color:#1e9e55}
+.c1{left:0;top:16%}.c2{right:0;bottom:14%}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:0 5vw 6vh}.steps div{background:#123524;color:#e5f3dc;border-radius:20px;padding:24px}.steps b{color:#f5c518;font-size:14px}.steps h3{font-size:22px;margin:6px 0}
+footer{padding:20px 5vw;font-size:13px;color:#5a7464}
+@media(max-width:800px){.hero,.steps{grid-template-columns:1fr}nav ul{display:none}}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="#"><i></i>Greenfield Solar</a><ul><li>Solar panels</li><li>Batteries</li><li>EV chargers</li><li>Grants</li></ul><a class="cta" href="#">Free survey</a></nav>
+<section class="hero">
+  <div>
+    <span class="k">☀ Up to $7,500 in federal tax credit</span>
+    <h1>Make your roof <span>pay you back.</span></h1>
+    <p>Panels, batteries and installation in one fixed price. Most homes cut their power bill by 70% from the first month.</p>
+    <div class="calc"><label>Your monthly electric bill: <b>$180</b></label><div class="range"></div><div class="out"><div><small>Estimated yearly savings</small><b>$1,512</b></div><a href="#">Get my quote</a></div></div>
+  </div>
+  <div class="house" aria-hidden="true">
+    <svg viewBox="0 0 440 400"><circle cx="360" cy="70" r="40" fill="#f5c518"/><g stroke="#f5c518" stroke-width="6" stroke-linecap="round"><path d="M360 10v-4M300 70h-6M420 70h6M318 28l-4-4M402 28l4-4"/></g>
+      <path d="M60 210 L220 90 L380 210Z" fill="#123524"/>
+      <g fill="#1d4f8a" stroke="#9cc3f0" stroke-width="2"><path d="M110 196 L220 114 L250 136 L140 218Z"/><path d="M250 136 L280 158 L170 240 L140 218Z" opacity=".9"/></g>
+      <rect x="90" y="210" width="260" height="160" fill="#fff"/><rect x="200" y="280" width="50" height="90" fill="#1e9e55"/><rect x="120" y="250" width="50" height="40" fill="#cde3f7"/><rect x="280" y="250" width="50" height="40" fill="#cde3f7"/><rect x="0" y="370" width="440" height="30" fill="#bfe3ae"/></svg>
+    <div class="chip c1"><b>8.4 kW</b>generated today</div><div class="chip c2"><b>100%</b>battery charged</div>
+  </div>
+</section>
+<section class="steps"><div><b>STEP 1</b><h3>Free survey</h3><p>We check your roof from satellite photos.</p></div><div><b>STEP 2</b><h3>Fixed quote</h3><p>One price, no surprises.</p></div><div><b>STEP 3</b><h3>Installed in a day</h3><p>Certified local installers.</p></div></section>
+<footer>Concept design by Dr Sales · Greenfield Solar is a fictional company.</footer>
+</body></html>

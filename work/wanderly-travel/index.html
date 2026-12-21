@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wanderly — Small-group trips</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:Outfit,sans-serif;background:#fff;color:#0b2239}
+a{color:inherit;text-decoration:none}
+.hero{position:relative;min-height:88vh;color:#fff;overflow:hidden;background:linear-gradient(180deg,#ff9a62 0%,#ff6f6f 32%,#7b4bb6 70%,#1c2a5c 100%)}
+.sun{position:absolute;left:58%;top:30%;width:22vw;aspect-ratio:1;border-radius:50%;background:#ffe3a3;box-shadow:0 0 120px 40px #ffd27a88}
+.mtn{position:absolute;left:0;right:0;bottom:0;width:100%;height:58%}
+nav{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:22px 5vw}
+.logo{font-family:Unbounded,sans-serif;font-weight:800;font-size:24px}
+nav ul{display:flex;gap:30px;list-style:none;font-weight:600}
+nav .cta{background:#fff;color:#0b2239;padding:11px 20px;border-radius:99px;font-weight:600}
+.copy{position:relative;z-index:1;padding:8vh 5vw 0;max-width:900px}
+h1{font-family:Unbounded,sans-serif;font-weight:800;font-size:clamp(44px,6.6vw,108px);line-height:.95;letter-spacing:-.03em}
+.copy p{font-size:20px;max-width:30em;margin-top:22px;line-height:1.5;opacity:.95}
+.search{position:absolute;z-index:2;left:5vw;right:5vw;bottom:6vh;background:#fff;color:#0b2239;border-radius:22px;display:grid;grid-template-columns:repeat(3,1fr) auto;box-shadow:0 30px 60px #0b223955;overflow:hidden}
+.search div{padding:18px 24px;border-right:1px solid #e6ebf2}.search small{display:block;font-size:12px;color:#6b7a90;font-weight:600;text-transform:uppercase;letter-spacing:.1em}.search b{font-size:18px}
+.search a{background:#ff5d5d;color:#fff;font-weight:600;display:grid;place-items:center;padding:0 34px;font-size:17px}
+.trips{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:5vh 5vw}.trips div{border-radius:20px;padding:22px;color:#fff;min-height:150px;display:flex;flex-direction:column;justify-content:flex-end}.trips h3{font-family:Unbounded;font-size:18px}.trips p{opacity:.9}
+.t1{background:linear-gradient(160deg,#00b4d8,#0077b6)}.t2{background:linear-gradient(160deg,#ffb703,#fb8500)}.t3{background:linear-gradient(160deg,#52b788,#2d6a4f)}.t4{background:linear-gradient(160deg,#c77dff,#7b2cbf)}
+footer{padding:20px 5vw;font-size:13px;color:#6b7a90}
+@media(max-width:800px){nav ul{display:none}.search{grid-template-columns:1fr;position:relative;left:0;right:0;margin:30px 5vw}.trips{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<section class="hero">
+  <span class="sun" aria-hidden="true"></span>
+  <svg class="mtn" viewBox="0 0 1440 500" preserveAspectRatio="none" aria-hidden="true"><path d="M0 300 L220 120 L380 260 L560 60 L760 280 L940 140 L1140 300 L1300 180 L1440 260 V500 H0Z" fill="#3b2a6e"/><path d="M0 380 L180 260 L360 360 L600 220 L820 380 L1040 260 L1260 380 L1440 300 V500 H0Z" fill="#1c2a5c"/></svg>
+  <nav><a class="logo" href="#">wanderly</a><ul><li>Destinations</li><li>Trip styles</li><li>Reviews</li><li>About</li></ul><a class="cta" href="#">Plan my trip</a></nav>
+  <div class="copy"><h1>Go further than the guidebook.</h1><p>Small-group adventures of 12 people or fewer, led by locals. Flights, stays and the good bits all sorted.</p></div>
+  <div class="search"><div><small>Where</small><b>Patagonia</b></div><div><small>When</small><b>March 2027</b></div><div><small>Travellers</small><b>2 adults</b></div><a href="#">Find trips →</a></div>
+</section>
+<section class="trips"><div class="t1"><h3>Bali</h3><p>10 days · from $1,890</p></div><div class="t2"><h3>Morocco</h3><p>8 days · from $1,240</p></div><div class="t3"><h3>Costa Rica</h3><p>9 days · from $1,560</p></div><div class="t4"><h3>Japan</h3><p>12 days · from $2,980</p></div></section>
+<footer>Concept design by Dr Sales · Wanderly is a fictional travel company.</footer>
+</body></html>

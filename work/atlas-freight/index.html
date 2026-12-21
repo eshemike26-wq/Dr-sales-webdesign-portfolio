@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas Freight — Logistics without the guesswork</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:Archivo,sans-serif;background:#ecebe6;color:#1b1b1b}
+a{color:inherit;text-decoration:none}
+.mono{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+nav{display:grid;grid-template-columns:repeat(12,1fr);align-items:center;padding:18px 4vw;border-bottom:1px solid #1b1b1b}
+.logo{grid-column:span 3;font-weight:800;font-size:22px;letter-spacing:-.02em}.logo span{color:#ff5a1f}
+nav ul{grid-column:span 6;display:flex;gap:28px;list-style:none;font-weight:600;font-size:14px}
+nav .cta{grid-column:span 3;justify-self:end;background:#ff5a1f;color:#fff;padding:12px 20px;font-weight:600;font-size:14px}
+.hero{display:grid;grid-template-columns:repeat(12,1fr);min-height:76vh;border-bottom:1px solid #1b1b1b}
+.left{grid-column:span 7;padding:6vh 4vw;border-right:1px solid #1b1b1b;display:flex;flex-direction:column;justify-content:space-between}
+h1{font-size:clamp(52px,7.4vw,124px);line-height:.9;letter-spacing:-.045em;font-weight:800;margin-top:20px}h1 span{color:#ff5a1f}
+.left p{font-size:18px;line-height:1.55;max-width:30em;margin-top:24px;color:#444}
+.btns{display:flex;gap:0;margin-top:28px}.b1{background:#1b1b1b;color:#fff;padding:18px 28px;font-weight:600}.b2{border:1px solid #1b1b1b;padding:17px 28px;font-weight:600}
+.right{grid-column:span 5;display:grid;grid-template-rows:1fr auto}
+.map{position:relative;background:#1b1b1b;overflow:hidden}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.track{padding:20px 4vw;display:grid;gap:12px;background:#fff}
+.track div{display:flex;justify-content:space-between;border-bottom:1px dashed #1b1b1b33;padding-bottom:10px;font-size:15px}.track b{color:#ff5a1f}
+.nums{display:grid;grid-template-columns:repeat(4,1fr)}.nums div{padding:26px 4vw;border-right:1px solid #1b1b1b}.nums div:last-child{border:0}.nums b{display:block;font-size:44px;letter-spacing:-.04em;font-weight:800}
+footer{padding:20px 4vw;border-top:1px solid #1b1b1b;font-size:13px;color:#555}
+@media(max-width:800px){.left,.right{grid-column:1/-1}nav ul{display:none}.nums{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="#">ATLAS<span>/</span>FREIGHT</a><ul><li>Services</li><li>Track</li><li>Industries</li><li>Careers</li></ul><a class="cta" href="#">Get a quote</a></nav>
+<section class="hero">
+  <div class="left">
+    <span class="mono">[01] Road · Sea · Air — 42 countries</span>
+    <div>
+      <h1>Freight that<br>shows up<span>.</span></h1>
+      <p>Live tracking on every pallet, one account manager per client and quotes back in under an hour. Logistics without the guesswork.</p>
+      <div class="btns"><a class="b1" href="#">Get a quote in 60 min →</a><a class="b2" href="#">Track a shipment</a></div>
+    </div>
+  </div>
+  <div class="right">
+    <div class="map" aria-hidden="true"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><g stroke="#ffffff1a">
+      <path d="M0 50H400M0 100H400M0 150H400M0 200H400M0 250H400M50 0V300M100 0V300M150 0V300M200 0V300M250 0V300M300 0V300M350 0V300"/></g>
+      <path d="M60 220 C120 120 220 210 340 70" stroke="#ff5a1f" stroke-width="3" fill="none" stroke-dasharray="8 6"/>
+      <circle cx="60" cy="220" r="7" fill="#fff"/><circle cx="340" cy="70" r="7" fill="#ff5a1f"/><circle cx="214" cy="160" r="12" fill="#ff5a1f" opacity=".3"/><circle cx="214" cy="160" r="5" fill="#ff5a1f"/>
+      <text x="74" y="240" fill="#fff" font-family="IBM Plex Mono" font-size="11">ROTTERDAM</text><text x="270" y="60" fill="#fff" font-family="IBM Plex Mono" font-size="11">LAGOS</text></svg></div>
+    <div class="track"><span class="mono">Shipment AF-20417</span><div>Status <b>In transit</b></div><div>ETA <span>Thu, 14:00</span></div></div>
+  </div>
+</section>
+<section class="nums"><div><span class="mono">On time</span><b>98.6%</b></div><div><span class="mono">Pallets / yr</span><b>1.2M</b></div><div><span class="mono">Quote time</span><b>&lt;60m</b></div><div><span class="mono">Hubs</span><b>18</b></div></section>
+<footer>Concept design by Dr Sales · Atlas Freight is a fictional company.</footer>
+</body></html>

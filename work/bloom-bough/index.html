@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bloom &amp; Bough — Florist</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Caveat:wght@600&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:Karla,sans-serif;background:#fde8ea;color:#40232b;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 6vw}
+.logo{font-family:'Playfair Display',serif;font-size:28px}.logo i{color:#d2557a}
+nav ul{display:flex;gap:32px;list-style:none;font-weight:600;font-size:15px}
+nav .cta{background:#40232b;color:#fde8ea;padding:12px 22px;border-radius:14px;font-weight:600}
+.hero{position:relative;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:4vh 6vw 8vh;min-height:76vh}
+.note{font-family:Caveat,cursive;font-size:30px;color:#d2557a;transform:rotate(-4deg);display:inline-block}
+h1{font-family:'Playfair Display',serif;font-size:clamp(48px,6.6vw,108px);line-height:1;font-weight:500;margin:10px 0 22px}h1 i{color:#d2557a}
+.hero p{font-size:19px;line-height:1.6;max-width:28em;color:#6b4651}
+.btns{display:flex;gap:14px;margin-top:30px}.b1{background:#d2557a;color:#fff;padding:16px 28px;border-radius:16px;font-weight:600;box-shadow:0 10px 0 #a63c5d}.b2{padding:16px 10px;font-weight:600;border-bottom:2px solid #40232b}
+.bouquet{position:relative;aspect-ratio:1}
+.bouquet svg{width:100%;height:100%}
+.tagc{position:absolute;right:4%;bottom:10%;background:#fff;padding:14px 18px;border-radius:14px;box-shadow:0 16px 30px #40232b22;transform:rotate(5deg);font-weight:600}.tagc span{font-family:Caveat,cursive;font-size:24px;color:#d2557a;display:block}
+.row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 6vw 7vh}.row div{background:#fff;border-radius:22px;padding:24px}.row h3{font-family:'Playfair Display',serif;font-weight:500;font-size:22px}.row p{color:#6b4651;margin-top:6px}
+footer{padding:22px 6vw;font-size:13px;color:#8a6670}
+@media(max-width:800px){.hero,.row{grid-template-columns:1fr}nav ul{display:none}}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="#">Bloom <i>&amp;</i> Bough</a><ul><li>Bouquets</li><li>Weddings</li><li>Subscriptions</li><li>Workshops</li></ul><a class="cta" href="#">Send flowers</a></nav>
+<section class="hero">
+  <div>
+    <span class="note">same-day delivery before 2pm ✿</span>
+    <h1>Flowers that say it <i>better</i> than you can.</h1>
+    <p>Seasonal bouquets arranged by hand every morning, wrapped in paper and delivered across the city with a handwritten card.</p>
+    <div class="btns"><a class="b1" href="#">Shop today's bouquets</a><a class="b2" href="#">Wedding flowers</a></div>
+  </div>
+  <div class="bouquet" aria-hidden="true">
+    <svg viewBox="0 0 400 400">
+      <path d="M200 380 L170 240 M200 380 L200 230 M200 380 L232 240" stroke="#5f8a4e" stroke-width="6"/>
+      <path d="M150 300 L250 300 L220 390 L180 390Z" fill="#f2d6b3"/>
+      <g fill="#5f8a4e"><ellipse cx="130" cy="200" rx="40" ry="16" transform="rotate(-30 130 200)"/><ellipse cx="275" cy="195" rx="40" ry="16" transform="rotate(30 275 195)"/></g>
+      <g><circle cx="200" cy="150" r="58" fill="#d2557a"/><circle cx="200" cy="150" r="38" fill="#e27d9a"/><circle cx="200" cy="150" r="18" fill="#f3a9bd"/></g>
+      <g><circle cx="120" cy="140" r="42" fill="#f6b6c4"/><circle cx="120" cy="140" r="16" fill="#fbe0e6"/></g>
+      <g><circle cx="284" cy="132" r="44" fill="#f4c76a"/><circle cx="284" cy="132" r="14" fill="#c98a2b"/></g>
+      <g><circle cx="160" cy="220" r="30" fill="#fff"/><circle cx="160" cy="220" r="10" fill="#f4c76a"/></g>
+      <g><circle cx="248" cy="222" r="32" fill="#c9a7e8"/><circle cx="248" cy="222" r="12" fill="#efe1fb"/></g>
+      <circle cx="210" cy="72" r="22" fill="#f6b6c4"/>
+    </svg>
+    <div class="tagc"><span>from</span>£38</div>
+  </div>
+</section>
+<section class="row"><div><h3>Daily bouquets</h3><p>Picked at dawn, at your door by dusk.</p></div><div><h3>Weddings</h3><p>Arches, aisles and bouquets.</p></div><div><h3>Flower club</h3><p>Fresh stems every fortnight.</p></div><div><h3>Workshops</h3><p>Make your own wreath.</p></div></section>
+<footer>Concept design by Dr Sales · Bloom &amp; Bough is a fictional florist.</footer>
+</body></html>

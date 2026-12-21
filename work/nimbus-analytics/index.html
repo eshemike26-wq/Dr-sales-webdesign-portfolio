@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nimbus — Analytics that explain themselves</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:Sora,sans-serif;background:#07071a;color:#e8e8ff;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.glow{position:absolute;inset:0;background:radial-gradient(50% 40% at 50% 0%,#6d4dff55,transparent),radial-gradient(30% 30% at 85% 30%,#00d1ff33,transparent),radial-gradient(30% 30% at 10% 40%,#ff4fd833,transparent);pointer-events:none}
+nav{position:relative;display:flex;justify-content:space-between;align-items:center;padding:22px 6vw}
+.logo{font-weight:700;font-size:22px;display:flex;gap:10px;align-items:center}.logo i{width:26px;height:26px;border-radius:8px;background:conic-gradient(from 200deg,#6d4dff,#00d1ff,#ff4fd8,#6d4dff)}
+nav ul{display:flex;gap:30px;list-style:none;font-size:14px;color:#a9a9d6}
+nav .cta{background:#fff;color:#07071a;padding:10px 18px;border-radius:10px;font-weight:600;font-size:14px}
+.hero{position:relative;text-align:center;padding:9vh 6vw 0}
+.chip{display:inline-block;padding:7px 14px;border-radius:99px;border:1px solid #ffffff22;background:#ffffff0d;font-size:13px;color:#c7c7f0}
+h1{font-size:clamp(42px,6.4vw,96px);line-height:1.02;letter-spacing:-.04em;margin:22px auto 20px;max-width:12em;font-weight:700;background:linear-gradient(180deg,#fff,#a9a9d6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:34em;margin:0 auto;color:#a9a9d6;font-size:18px;line-height:1.6}
+.btns{display:flex;gap:12px;justify-content:center;margin-top:30px}.b1{background:linear-gradient(135deg,#6d4dff,#00b7ff);padding:15px 26px;border-radius:12px;font-weight:600;box-shadow:0 10px 40px #6d4dff66}.b2{padding:15px 26px;border-radius:12px;border:1px solid #ffffff22;background:#ffffff0a}
+.dash{position:relative;margin:56px auto 0;max-width:1100px;border-radius:20px 20px 0 0;border:1px solid #ffffff1f;border-bottom:0;background:linear-gradient(180deg,#ffffff12,#ffffff05);backdrop-filter:blur(20px);padding:22px;display:grid;grid-template-columns:200px 1fr;gap:18px;text-align:left}
+.side{display:flex;flex-direction:column;gap:10px;font-size:13px;color:#a9a9d6}.side span{padding:9px 12px;border-radius:8px}.side .on{background:#ffffff14;color:#fff}
+.main{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.kpi{background:#ffffff0a;border:1px solid #ffffff14;border-radius:14px;padding:16px}.kpi small{color:#a9a9d6;font-size:12px}.kpi b{display:block;font-size:26px;margin-top:6px}.kpi em{font-style:normal;color:#3ee6a8;font-size:12px}
+.chart{grid-column:1/-1;background:#ffffff0a;border:1px solid #ffffff14;border-radius:14px;padding:16px;height:200px}
+footer{padding:24px 6vw;font-size:13px;color:#6f6f9a;text-align:center;border-top:1px solid #ffffff14}
+@media(max-width:800px){nav ul{display:none}.dash{grid-template-columns:1fr}.side{display:none}}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<nav><a class="logo" href="#"><i></i>Nimbus</a><ul><li>Product</li><li>Integrations</li><li>Pricing</li><li>Docs</li></ul><a class="cta" href="#">Start free</a></nav>
+<section class="hero">
+  <span class="chip">✦ New: AI weekly summaries</span>
+  <h1>Analytics that explain themselves.</h1>
+  <p>Nimbus connects your store, ads and CRM, then tells you in plain English what changed this week and what to do next.</p>
+  <div class="btns"><a class="b1" href="#">Start 14-day trial</a><a class="b2" href="#">Watch 2-min demo</a></div>
+  <div class="dash" aria-hidden="true">
+    <div class="side"><span class="on">Overview</span><span>Revenue</span><span>Campaigns</span><span>Customers</span><span>Reports</span></div>
+    <div class="main">
+      <div class="kpi"><small>Revenue</small><b>$184,220</b><em>▲ 18.2%</em></div>
+      <div class="kpi"><small>Conversion</small><b>3.84%</b><em>▲ 0.6 pts</em></div>
+      <div class="kpi"><small>CAC</small><b>$21.40</b><em>▼ 12%</em></div>
+      <div class="chart"><svg viewBox="0 0 600 160" width="100%" height="100%" preserveAspectRatio="none"><defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#6d4dff" stop-opacity=".6"/><stop offset="1" stop-color="#6d4dff" stop-opacity="0"/></linearGradient></defs><path d="M0 130 C60 120 90 90 140 100 S240 60 300 70 400 30 460 40 560 10 600 14 V160 H0Z" fill="url(#g)"/><path d="M0 130 C60 120 90 90 140 100 S240 60 300 70 400 30 460 40 560 10 600 14" stroke="#9f8bff" stroke-width="3" fill="none"/><path d="M0 140 C80 138 140 120 220 124 S360 100 440 96 540 80 600 76" stroke="#00d1ff" stroke-width="2" fill="none" stroke-dasharray="6 6"/></svg></div>
+    </div>
+  </div>
+</section>
+<footer>Concept design by Dr Sales · Nimbus is a fictional product.</footer>
+</body></html>

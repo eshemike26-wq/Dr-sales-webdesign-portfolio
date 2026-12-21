@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Velocity Motors — Performance car dealer</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:ital,wght@0,600;0,800;1,800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:Inter,sans-serif;background:#0a0a0c;color:#f4f4f5;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 5vw;position:relative;z-index:2}
+.logo{font-family:'Saira Condensed',sans-serif;font-style:italic;font-weight:800;font-size:30px;letter-spacing:.02em}.logo span{color:#e11d2e}
+nav ul{display:flex;gap:30px;list-style:none;font-size:14px;color:#a1a1aa;font-weight:600}
+nav .cta{background:#e11d2e;padding:11px 20px;font-weight:600;font-size:14px;clip-path:polygon(8% 0,100% 0,92% 100%,0 100%)}
+.hero{position:relative;min-height:80vh;padding:4vh 5vw;overflow:hidden}
+.speed{position:absolute;inset:0;background:repeating-linear-gradient(100deg,transparent 0 60px,#ffffff06 60px 62px),radial-gradient(60% 50% at 70% 70%,#e11d2e33,transparent)}
+h1{position:relative;font-family:'Saira Condensed',sans-serif;font-style:italic;font-weight:800;font-size:clamp(70px,12vw,200px);line-height:.85;text-transform:uppercase;letter-spacing:-.01em}
+h1 span{display:block;-webkit-text-stroke:2px #e11d2e;color:transparent}
+.car{position:absolute;right:-4vw;bottom:8vh;width:66vw;max-width:980px}
+.info{position:relative;display:flex;gap:4vw;margin-top:3vh;align-items:flex-start}
+.info p{max-width:24em;color:#a1a1aa;font-size:17px;line-height:1.6}
+.b1{background:#f4f4f5;color:#0a0a0c;padding:15px 24px;font-weight:600;white-space:nowrap}
+.specs{position:absolute;left:5vw;bottom:6vh;display:flex;gap:40px;z-index:1}.specs b{font-family:'Saira Condensed',sans-serif;font-size:42px;display:block;font-weight:800}.specs span{font-size:12px;color:#a1a1aa;text-transform:uppercase;letter-spacing:.14em}
+.stock{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#27272a}.stock div{background:#111114;padding:24px 5vw}.stock h3{font-family:'Saira Condensed',sans-serif;font-size:28px;font-weight:600}.stock p{color:#a1a1aa;margin-top:4px}.stock b{color:#e11d2e}
+footer{padding:20px 5vw;font-size:13px;color:#71717a}
+@media(max-width:800px){nav ul{display:none}.stock{grid-template-columns:1fr}.car{position:relative;width:100%;right:0;bottom:0}.specs{position:relative;left:0;bottom:0}}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="#">VELOCITY<span>/</span>MOTORS</a><ul><li>Inventory</li><li>Finance</li><li>Sell your car</li><li>Service</li></ul><a class="cta" href="#">Book a test drive</a></nav>
+<section class="hero">
+  <div class="speed" aria-hidden="true"></div>
+  <h1>Built to<span>be driven.</span></h1>
+  <div class="info"><p>Hand-picked performance cars, inspected on 150 points and delivered to your driveway. Finance decisions in minutes.</p><a class="b1" href="#">Browse 214 cars →</a></div>
+  <svg class="car" viewBox="0 0 800 260" aria-hidden="true">
+    <defs><linearGradient id="bodyg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff3b4a"/><stop offset="1" stop-color="#7a0610"/></linearGradient></defs>
+    <ellipse cx="400" cy="236" rx="360" ry="16" fill="#000" opacity=".6"/>
+    <path d="M40 190 C60 150 120 140 200 132 L300 82 C360 58 470 56 540 84 L640 132 C720 140 770 160 770 196 L770 214 L40 214Z" fill="url(#bodyg)"/>
+    <path d="M318 92 C370 70 460 70 520 92 L580 130 L270 130Z" fill="#111" opacity=".85"/>
+    <path d="M60 170 H760" stroke="#ffffff33" stroke-width="2"/>
+    <circle cx="200" cy="214" r="42" fill="#111"/><circle cx="200" cy="214" r="24" fill="#3f3f46"/><circle cx="620" cy="214" r="42" fill="#111"/><circle cx="620" cy="214" r="24" fill="#3f3f46"/>
+    <path d="M740 168 h26 v12 h-26z" fill="#fde68a"/>
+  </svg>
+  <div class="specs"><div><b>0–60</b><span>in 3.4 sec</span></div><div><b>503</b><span>Horsepower</span></div><div><b>$899</b><span>Per month</span></div></div>
+</section>
+<section class="stock"><div><h3>2024 GT Coupe</h3><p>12k miles · <b>$58,900</b></p></div><div><h3>2023 RS Wagon</h3><p>9k miles · <b>$71,400</b></p></div><div><h3>2022 Roadster</h3><p>18k miles · <b>$46,200</b></p></div></section>
+<footer>Concept design by Dr Sales · Velocity Motors is a fictional dealer.</footer>
+</body></html>

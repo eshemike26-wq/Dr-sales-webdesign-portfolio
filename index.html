@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Manrope:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=32">
+  <link rel="stylesheet" href="assets/css/styles.css?v=40">
   <script>
     // Runs before paint: enables JS-only styles and decides whether to show the intro loader
     (function () {
@@ -143,93 +143,66 @@
       </div>
     </section>
 
-    <!-- ============ SELECTED WORK ============ -->
-    <!-- PLACEHOLDER: these four projects are sample sites in /work. Swap in your real work (name, type, year, result, link). -->
-    <section class="section work" id="work" aria-labelledby="work-title">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="display" id="work-title"><span class="mask"><span>Selected</span></span> <span class="mask"><span class="outline">work</span></span></h2>
-          <p class="section-lede reveal">A few recent sites. Each one was designed around a single goal: more sales, more leads or more bookings.</p>
+    <!-- ============ WORK SHOWCASE ============ -->
+    <!-- Projects come from assets/js/projects.js. Scroll walks through a 3D spiral of 30 sites. -->
+    <section class="showcase" id="work" aria-labelledby="work-title">
+      <div class="sc-sticky">
+        <div class="sc-glow" aria-hidden="true"></div>
+        <p class="sc-bignum" aria-hidden="true"><span data-sc-bignum>01</span></p>
+
+        <div class="sc-stage" aria-hidden="true">
+          <div class="sc-helix" data-sc-helix></div>
         </div>
 
-        <div class="work-grid">
-          <!-- Project 1 -->
-          <article class="work-card">
-            <a class="work-link" href="work/glow-naturals/" target="_blank" rel="noopener" data-cursor="View site">
-              <div class="work-visual reveal-img">
-                <div class="site">
-                  <div class="site-bar" aria-hidden="true"><i></i><i></i><i></i><span>glownaturals.com</span></div>
-                  <div class="site-view"><iframe src="work/glow-naturals/" title="Glow Naturals homepage preview" loading="lazy" tabindex="-1" aria-hidden="true" scrolling="no"></iframe></div>
-                </div>
-              </div>
-              <div class="work-meta">
-                <h3>Glow Naturals</h3>
-                <p>Online store · 2026</p>
-              </div>
-              <span class="sr-only">(opens the live site in a new tab)</span>
-            </a>
-            <ul class="tags" aria-label="Scope"><li>E-commerce</li><li>Shopify</li><li>Product pages</li></ul>
-            <p class="work-result"><b>2×</b> more orders from mobile visitors</p>
-          </article>
+        <div class="sc-head container">
+          <p class="eyebrow">Portfolio · <span data-sc-total>30</span> websites</p>
+          <h2 class="display" id="work-title"><span class="mask"><span>Step inside</span></span> <span class="mask"><span class="outline">my work</span></span></h2>
+          <p class="sc-lede"><span data-sc-total>30</span> websites across <span data-sc-industries>14</span> industries, each in a different style. <b>Scroll to walk through them</b>, or click the front site to open it.</p>
+        </div>
 
-          <!-- Project 2 -->
-          <article class="work-card">
-            <a class="work-link" href="work/keystone-homes/" target="_blank" rel="noopener" data-cursor="View site">
-              <div class="work-visual reveal-img">
-                <div class="site">
-                  <div class="site-bar" aria-hidden="true"><i></i><i></i><i></i><span>keystonehomes.com</span></div>
-                  <div class="site-view"><iframe src="work/keystone-homes/" title="Keystone Homes homepage preview" loading="lazy" tabindex="-1" aria-hidden="true" scrolling="no"></iframe></div>
-                </div>
-              </div>
-              <div class="work-meta">
-                <h3>Keystone Homes</h3>
-                <p>Business website · 2026</p>
-              </div>
-              <span class="sr-only">(opens the live site in a new tab)</span>
-            </a>
-            <ul class="tags" aria-label="Scope"><li>Real estate</li><li>Webflow</li><li>Listings</li></ul>
-            <p class="work-result"><b>+64%</b> viewing requests in 3 months</p>
-          </article>
+        <div class="sc-ui container">
+          <div class="sc-caption" aria-live="polite">
+            <span class="sc-count"><span data-sc-index>01</span> / <span data-sc-total>30</span></span>
+            <span class="sc-name" data-sc-name>Project</span>
+            <span class="sc-meta"><span data-sc-kind></span> · <em data-sc-style></em></span>
+            <span class="sc-type" data-sc-type>Client site</span>
+          </div>
 
-          <!-- Project 3 -->
-          <article class="work-card">
-            <a class="work-link" href="work/bright-path-academy/" target="_blank" rel="noopener" data-cursor="View site">
-              <div class="work-visual reveal-img">
-                <div class="site">
-                  <div class="site-bar" aria-hidden="true"><i></i><i></i><i></i><span>brightpath.academy</span></div>
-                  <div class="site-view"><iframe src="work/bright-path-academy/" title="Bright Path Academy homepage preview" loading="lazy" tabindex="-1" aria-hidden="true" scrolling="no"></iframe></div>
-                </div>
-              </div>
-              <div class="work-meta">
-                <h3>Bright Path Academy</h3>
-                <p>Landing page · 2025</p>
-              </div>
-              <span class="sr-only">(opens the live site in a new tab)</span>
-            </a>
-            <ul class="tags" aria-label="Scope"><li>Online courses</li><li>Landing page</li><li>Webinar funnel</li></ul>
-            <p class="work-result"><b>38%</b> of visitors signed up</p>
-          </article>
+          <div class="sc-progress" aria-hidden="true"><i data-sc-bar></i></div>
 
-          <!-- Project 4 -->
-          <article class="work-card">
-            <a class="work-link" href="work/hudson-threads/" target="_blank" rel="noopener" data-cursor="View site">
-              <div class="work-visual reveal-img">
-                <div class="site">
-                  <div class="site-bar" aria-hidden="true"><i></i><i></i><i></i><span>hudsonthreads.co</span></div>
-                  <div class="site-view"><iframe src="work/hudson-threads/" title="Hudson Threads homepage preview" loading="lazy" tabindex="-1" aria-hidden="true" scrolling="no"></iframe></div>
-                </div>
-              </div>
-              <div class="work-meta">
-                <h3>Hudson Threads</h3>
-                <p>Store redesign · 2025</p>
-              </div>
-              <span class="sr-only">(opens the live site in a new tab)</span>
+          <div class="sc-actions">
+            <button class="sc-step" type="button" data-sc-prev aria-label="Previous website">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+            </button>
+            <label class="sc-select">
+              <span class="sr-only">Jump to a website</span>
+              <select data-sc-select></select>
+            </label>
+            <button class="sc-step" type="button" data-sc-next aria-label="Next website">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <a class="btn btn-orange btn-sm sc-visit" data-sc-visit href="#" target="_blank" rel="noopener">
+              <span class="btn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              Visit site
             </a>
-            <ul class="tags" aria-label="Scope"><li>Fashion</li><li>Redesign</li><li>WooCommerce</li></ul>
-            <p class="work-result"><b>−41%</b> fewer abandoned carts</p>
-          </article>
+            <button class="sc-all" type="button" data-sc-open-index>View all <span data-sc-total>30</span></button>
+          </div>
+
+          <a class="sc-skip" href="#services">Skip the portfolio ↓</a>
         </div>
       </div>
+
+      <!-- Index of every project, with industry filters -->
+      <dialog class="sc-index" data-sc-index-dialog aria-labelledby="sc-index-title">
+        <div class="sc-index-head">
+          <h3 id="sc-index-title">All <span data-sc-total>30</span> websites</h3>
+          <button class="sc-close" type="button" data-sc-close aria-label="Close">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+        </div>
+        <div class="sc-filters" role="group" aria-label="Filter by industry" data-sc-filters></div>
+        <ul class="sc-grid" data-sc-grid></ul>
+      </dialog>
     </section>
 
     <!-- ============ SERVICES ============ -->
@@ -464,6 +437,8 @@
     <symbol id="star" viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></symbol>
   </svg>
 
-  <script src="assets/js/main.js?v=32" defer></script>
+  <script src="assets/js/projects.js?v=1" defer></script>
+  <script src="assets/js/showcase.js?v=4" defer></script>
+  <script src="assets/js/main.js?v=33" defer></script>
 </body>
 </html>
