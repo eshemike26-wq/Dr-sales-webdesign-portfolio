@@ -34,7 +34,7 @@
     el.dataset.i = i;
     el.innerHTML =
       '<span class="sc-bar"><i></i><i></i><i></i><span>' + host(p.url) + '</span></span>' +
-      '<img alt="" width="1200" height="750" decoding="async" data-src="assets/img/work/' + p.slug + '.webp">';
+      '<img alt="" width="1200" height="750" decoding="async" data-src="assets/img/work/' + p.slug + '.webp?v=2">';
     helix.appendChild(el);
     const opt = document.createElement('option');
     opt.value = i;
@@ -197,7 +197,7 @@
       li.dataset.industry = p.industry;
       li.innerHTML =
         '<a class="sc-card" href="' + p.url + '" target="_blank" rel="noopener">' +
-        '<span class="sc-thumb"><img src="assets/img/work/' + p.slug + '.webp" alt="" loading="lazy" width="1200" height="750"></span>' +
+        '<span class="sc-thumb"><img src="assets/img/work/' + p.slug + '.webp?v=2" alt="" loading="lazy" width="1200" height="750"></span>' +
         '<span class="sc-card-num">' + pad(i + 1) + '</span>' +
         '<span class="sc-card-name">' + p.name + '</span>' +
         '<span class="sc-card-meta">' + p.industry + ' · ' + p.style + '</span>' +
